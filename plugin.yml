@@ -1,0 +1,8 @@
+name: PvPToggle
+version: 1.0
+main: me.yourname.pvptoggle.PvPTogglePlugin
+api-version: '1.21'
+commands:
+  pvp:
+    description: Toggle PvP on or off
+    usage: /pvp
